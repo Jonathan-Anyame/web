@@ -1,6 +1,6 @@
 # Roomly · Campus study spaces
 
-Roomly helps students find and reserve seats in campus study rooms. It includes a seven day session browser, room filters, a space directory, seat reservations and cancellation history. A booking reduces availability; cancelling it releases the seats.
+Roomly helps students find and reserve seats in campus study rooms. It includes a seven day session browser, room and time filters, a group size selector, illustrated room cards, a space directory, seat reservations and cancellation history. The booking form previews selected seats and shows a receipt after confirmation. A booking reduces availability; cancelling it releases the seats.
 
 ## Preview
 
@@ -39,7 +39,7 @@ Open the same local URL. Node may print an experimental SQLite warning on some v
 - `REQUIREMENTS.md` records the requirements prompt and follow-ups.
 - `docs/assessment-notes.md` contains explanations and practice tasks.
 
-The browser sends a booking request to Express. The server checks the session's confirmed seat total and inserts the booking in a transaction. The store then reloads bookings and availability. Cancellation changes the booking status, so the same seat calculation releases its seats.
+The browser sends a booking request to Express. The server checks the session's confirmed seat total and inserts the booking in a transaction. The store then reloads bookings and availability. The dashboard also refreshes every 30 seconds while the page is visible. Cancellation changes the booking status, so the same seat calculation releases its seats.
 
 ## API
 

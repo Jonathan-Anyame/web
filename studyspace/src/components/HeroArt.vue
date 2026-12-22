@@ -1,45 +1,37 @@
 <template>
-<svg class="hero-art" viewBox="0 0 440 235" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <defs>
-    <pattern id="gridlines" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#e2efd2" stroke-opacity=".13" stroke-width="1"/></pattern>
-  </defs>
-  <rect width="440" height="235" fill="url(#gridlines)"/>
-  <circle cx="272" cy="116" r="103" fill="#b7cd9b" opacity=".24"/>
-  <path d="M31 202L229 229 414 179 218 154Z" fill="#142f29" opacity=".25"/>
-  <!-- Isometric room shell -->
-  <path d="M59 151L235 198 389 151 212 109Z" fill="#d2b98b" stroke="#536b52" stroke-width="2"/>
-  <path d="M59 151V50L235 94V198Z" fill="#dce5c8" stroke="#536b52" stroke-width="2"/>
-  <path d="M235 198V94L389 49V151Z" fill="#b9cfa6" stroke="#536b52" stroke-width="2"/>
-  <path d="M59 50L212 9 389 49 235 94Z" fill="#e9efd9" stroke="#536b52" stroke-width="2"/>
-  <path d="M71 63L222 101V170L71 132Z" fill="#c4d7b6" stroke="#829d7a" stroke-width="2"/>
-  <!-- Window panes -->
-  <path d="M84 74L205 104V146L84 117Z" fill="#8ab5ab" stroke="#526e5a" stroke-width="3"/>
-  <path d="M88 105L111 94 141 117 158 105 202 132V143L88 115Z" fill="#a9c9ad"/>
-  <path d="M124 84V127 M164 94V136" stroke="#526e5a" stroke-width="3"/>
-  <path d="M84 117L205 146" stroke="#526e5a" stroke-width="4"/>
-  <!-- Wall shelves -->
-  <path d="M257 109L363 78V84L257 116Z M257 134L363 103V109L257 141Z" fill="#8c9e75" stroke="#617654" stroke-width="2"/>
-  <g stroke="#526e5a" stroke-width="1.3">
-    <path d="M267 106V91L275 89V104Z" fill="#d99d69"/><path d="M276 103V87L284 85V101Z" fill="#eee0a6"/>
-    <path d="M288 100V82L295 80V98Z" fill="#729788"/><path d="M304 95L300 80 306 78 312 93Z" fill="#d9ae82"/>
-    <path d="M324 89V72L332 70V86Z" fill="#d5a56f"/><path d="M334 85V69L344 66V82Z" fill="#e4d8a1"/>
-    <path d="M271 130V119L279 117V128Z M282 127V114L290 112V125Z" fill="#8ba798"/>
-  </g>
-  <!-- Table and chairs -->
-  <g stroke="#56694e" stroke-width="2" stroke-linejoin="round">
-    <path d="M133 153L129 174 140 177 147 157Z M180 165L180 187 191 190 195 168Z M233 156L234 177 244 175 245 152Z" fill="#7a9072"/>
-    <path d="M113 139L113 156 131 161 137 143Z M249 139L250 158 267 154 269 134Z" fill="#7f9f83"/>
-    <path d="M130 140L204 158 268 139 194 121Z" fill="#ead2a5"/>
-    <path d="M130 140V146L204 165 268 146V139L204 158Z" fill="#bb9568"/>
-    <path d="M146 147L144 169 151 171 155 149Z M242 148L241 168 247 166 250 146Z" fill="#8c7957"/>
-    <path d="M175 139L194 144 208 140 189 135Z" fill="#f1e9cb"/>
-    <path d="M219 145L228 142 232 136 223 138Z" fill="#a2b6a4"/>
-  </g>
-  <!-- Plant -->
-  <g stroke="#556c50" stroke-width="2" stroke-linecap="round">
-    <path d="M77 150l3 16 13 4 6-16Z" fill="#c38963"/>
-    <path d="M88 155V128" fill="none"/>
-    <path d="M88 145Q72 144 72 132Q87 132 88 145 M88 140Q101 137 103 124Q88 126 88 140 M88 134Q78 126 82 117Q92 122 88 134" fill="#7b9d72"/>
-  </g>
-</svg>
+  <svg class="hero-art" viewBox="0 0 470 235" aria-hidden="true">
+    <defs>
+      <linearGradient id="heroFloor" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bdb0ff"/><stop offset="1" stop-color="#7760d0"/></linearGradient>
+      <linearGradient id="heroWall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eeeaff"/><stop offset="1" stop-color="#ac9bef"/></linearGradient>
+    </defs>
+    <g fill="none" stroke="#c5baff" opacity=".2">
+      <ellipse cx="260" cy="119" rx="172" ry="92" transform="rotate(-12 260 119)"/>
+      <ellipse cx="260" cy="119" rx="143" ry="74" transform="rotate(-12 260 119)"/>
+      <path d="M29 170l403-104M58 204l392-106M92 230l365-99M109 39l298 168M154 22l294 162"/>
+    </g>
+    <path d="M65 176l183 49 185-55-181-48Z" fill="#191343" opacity=".35"/>
+    <g stroke="#6654af" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M72 155l170 46 180-53-171-45Z" fill="url(#heroFloor)"/>
+      <path d="M72 155v10l170 47 180-54v-10l-180 53Z" fill="#7160bf"/>
+      <path d="M72 155V57l170 45v99Z" fill="url(#heroWall)"/>
+      <path d="M72 57l179-52 171 46-180 51Z" fill="#ede8ff"/>
+      <path d="M242 102l180-51v97l-180 53Z" fill="#b5a5ef"/>
+      <path d="M88 73l137 36v46L88 119Z" fill="#8278ce"/>
+      <path d="M93 79l127 34v36L93 116Z" fill="#a6d7e8"/>
+      <path d="M93 105l27-14 27 24 25-14 48 35v13L93 116Z" fill="#89b9d2"/>
+      <path d="M134 90v36m43-25v36" fill="none" stroke="#7463b5" stroke-width="3"/>
+      <path d="M263 111l139-40v6l-139 41Zm0 23 139-40v6l-139 41Z" fill="#8f7ed1"/>
+      <path d="M275 107V92l8-3v16Zm11-3V86l8-2v17Zm13-4V82l7-2v18Zm28-8V76l9-3v17Zm12-4V70l8-3v19Zm13-4V65l8-2v19Zm19-5V63l8-2v16Z" fill="#f4bb9c"/>
+      <path d="M306 98V83l8-2v15Zm45 27v-15l9-3v16Zm13-4v-16l8-2v16Z" fill="#cbdcfc"/>
+      <path d="M135 150l-5 25 10 3 8-24m46 11v24l11 3 4-25m74-9 2 23 10-3 2-24" fill="#7d68b2"/>
+      <path d="M120 142l88 23 87-25-87-23Z" fill="#f5c3a7"/>
+      <path d="M120 142v7l88 24 87-26v-7l-87 25Z" fill="#c98c80"/>
+      <path d="M148 140l25 7 18-6-25-6Z" fill="#f4eaff"/>
+      <path d="M222 146l13-4 3-11-13 4Z" fill="#92bbd5"/>
+      <path d="M120 149l-2 20 15 5 6-20Zm173-9 2 19 16-5 3-20Z" fill="#987ed0"/>
+      <path d="M87 157l4 17 14 4 6-17Z" fill="#e39c94"/>
+      <path d="M99 162v-29m0 17q-16-4-17-17 15 2 17 17m0-7q2-13 15-18 1 12-15 18" fill="#8dd2b6" stroke="#558d84"/>
+    </g>
+    <g fill="#f3d49f"><path d="M437 42l2 7 7 2-7 2-2 7-2-7-7-2 7-2Z"/><circle cx="51" cy="91" r="3"/></g>
+  </svg>
 </template>

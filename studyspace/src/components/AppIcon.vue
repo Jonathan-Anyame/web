@@ -13,6 +13,11 @@ const paths = {
   check: 'M5 12l4 4L19 6',
   book: 'M12 6c-3-3-7-3-10-2v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-7-1-10 2z M12 6v15',
   spark: 'M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4L12 2z',
+  plus: 'M12 5v14 M5 12h14',
+  minus: 'M5 12h14',
+  arrow: 'M4 12h15 M13 6l6 6-6 6',
+  sliders: 'M4 7h10 M18 7h2 M4 17h2 M10 17h10 M14 4v6 M6 14v6',
+  seat: 'M6 12V6a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v6 M4 12h16v5H4z M7 17v4 M17 17v4',
   filter: 'M4 7h16 M7 12h10 M10 17h4'
 }
 </script>

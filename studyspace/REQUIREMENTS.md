@@ -14,3 +14,5 @@ Save rooms, sessions and bookings in SQLite. After refreshing the page or restar
 
 - Use a capacity rule across bookings for each session. Calculate availability from confirmed bookings and check capacity when saving.
 - Include a space directory and separate confirmed and cancelled booking views.
+- Add a modern responsive layout with illustrated room cards and availability indicators.
+- Let students filter sessions by time and group size, preview selected seats, and see a confirmation receipt after booking.

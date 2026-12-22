@@ -14,10 +14,15 @@ async function request(path, options) {
 }
 export const useRoomStore = defineStore('roomly', {
   state: () => ({ sessions: [], rooms: [], bookings: [], date: dateKey(), view: 'discover',
-    filter: 'All spaces', loading: false, error: '', notice: '', selected: null, busy: false }),
+    filter: 'All spaces', timeFilter: 'All times', partySize: 1, availableOnly: false, receipt: null, loading: false, error: '', notice: '', selected: null, busy: false }),
   getters: {
     visibleSessions(state) {
-      return state.sessions.filter(s => s.date === state.date && (state.filter === 'All spaces' || s.roomName === state.filter))
+      return state.sessions.filter(s => {
+        const timeMatches = state.timeFilter === 'All times' ||
+          (state.timeFilter === 'Morning' ? s.start < '12:00' : s.start >= '12:00')
+        return s.date === state.date && (state.filter === 'All spaces' || s.roomName === state.filter) &&
+          timeMatches && (!state.availableOnly || s.available >= state.partySize)
+      })
     },
     confirmedCount: state => state.bookings.filter(b => b.status === 'confirmed').length
   },
@@ -33,9 +38,10 @@ export const useRoomStore = defineStore('roomly', {
     async book(name, seats) {
       this.busy = true
       try {
-        await request('/bookings', { method: 'POST', body: JSON.stringify({ sessionId: this.selected.id, name, seats }) })
+        const booking = await request('/bookings', { method: 'POST', body: JSON.stringify({ sessionId: this.selected.id, name, seats }) })
+        this.receipt = booking
         this.selected = null
-        this.notice = 'Booking confirmed. Find it in My bookings.'
+        this.notice = ''
         await this.refresh()
         return true
       } catch (e) { return e.message } finally { this.busy = false }
